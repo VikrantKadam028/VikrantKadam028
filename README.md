@@ -1,8 +1,11 @@
 <!-- <p align="center">
   <img src="Linkedin banner (3).png" alt="Banner" width="100%" />
 </p> -->
-<p align="center">
+<!-- <p align="center">
   <img src="amsterdam-canal-bikes-dark.gif" alt="Amsterdam Canal Bicycles, animated ASCII art" width="600">
+</p> -->
+<p align="center">
+  <img src="vikrantk.png" alt="text logo" width="80%">
 </p>
 
 
