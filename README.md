@@ -5,7 +5,7 @@
   <img src="amsterdam-canal-bikes-dark.gif" alt="Amsterdam Canal Bicycles, animated ASCII art" width="600">
 </p> -->
 <p align="center">
-  <img src="vikrantk.png" alt="text logo" width="80%">
+  <img src="vikrantk.png" alt="text logo" width="30%">
 </p>
 
 
