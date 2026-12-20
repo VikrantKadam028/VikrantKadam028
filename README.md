@@ -12,7 +12,7 @@
 <div align="center">
   <!-- Profile Views -->
   <img src="https://vbr.nathanchung.dev/badge?page_id=VikrantKadam028&style=flat&color=ff69b4&logo=github&logoColor=white&label=Profile%20Views" 
-       alt="Profile Views" width="120" height="40"/>
+       alt="Profile Views" width="130" height="30"/>
 <br>
 
 </div>
