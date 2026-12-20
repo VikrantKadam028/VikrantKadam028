@@ -2,7 +2,7 @@
   <img src="Linkedin banner (3).png" alt="Banner" width="100%" />
 </p> -->
 <p align="center">
-  <img src="assets/amsterdam-canal-bikes.gif" alt="Amsterdam Canal Bicycles, animated ASCII art" width="720">
+  <img src="amsterdam-canal-bikes-dark.gif" alt="Amsterdam Canal Bicycles, animated ASCII art" width="800">
 </p>
 
 
